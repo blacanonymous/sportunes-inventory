@@ -1,0 +1,12 @@
+name = "sportunes-dashboard"
+pages_build_output_dir = "."
+compatibility_date = "2026-06-28"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "sportunes-db"
+database_id = "aa56817d-ac2e-49f9-b99a-540ecc98cbd1"
+
+[[r2_buckets]]
+binding = "MY_BUCKET"
+bucket_name = "sportunes-images-inventory"
